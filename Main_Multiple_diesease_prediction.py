@@ -13,7 +13,7 @@ from streamlit_option_menu import option_menu
 
 diabetes_model = pickle.load(open("D:/Multiple Disease Prediction System/diabetes_model.sav",'rb'))
 
-Heart_disease_model = pickle.load(open("D:\Multiple Disease Prediction System/heart_disease_model.sav",'rb'))
+Heart_disease_model = pickle.load(open("D:/Multiple Disease Prediction System/heart_disease_model.sav",'rb'))
 
 parkinsons_model = pickle.load(open("D:/Multiple Disease Prediction System/parkinsons_model.sav",'rb'))
 
